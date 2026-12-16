@@ -3,10 +3,13 @@ import threading
 import streamlit as st
 
 PREGUNTAS = [
-    ("Quien es el mas guapo entre todos?", "LEONCIO NSUE"),
+    ("Quien es el mas guapo entre Cristian, Marcos, Carlos, DROO Y lEONCIO NSUE?", "LEONCIO NSUE"),
     ("Como se llama la novia de Ebang Ntutumu?", "CRISTEL"),
     ("Como se llama la novia de Leoncio NSUE?", "CRISTINA"),
     ("Como se llama la novia de Marcos Nguema?", "CELINA"),
+    ("como se llama el negocio de CRISTEL", "ELIC BUQUETE"),
+    ("Como se llama el negocio de CRISTINA", "KEYSOMA"),
+    ("Quien es el feo entre Cristian, Marcos, Carlos, DROO Y lEO", "MARCOS"),
 ]
 
 # Memoria compartida por todos los que abren la app
